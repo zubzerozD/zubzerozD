@@ -10,8 +10,8 @@
     <img alt="Portfolio" title="Portfolio" src="https://img.shields.io/badge/Portfolio-sebastian--canales.quanthia.cl-000?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/sebasti%C3%A1n-canales/" target="_blank">
-    <img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/LinkedIn-sebastián--canales-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/sebastian-canales-ortiz/" target="_blank">
+    <img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/LinkedIn-sebastian--canales--ortiz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   &nbsp;
   <a href="https://github.com/zubzerozD?tab=followers" target="_blank">
@@ -25,62 +25,66 @@
 
 ---
 
-## 🚀 Stack Principal
+## Stack Principal
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-16-000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
   <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind"/>
+  <img src="https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
   <img src="https://img.shields.io/badge/Node.js-22-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
+  <img src="https://img.shields.io/badge/Python-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="Python FastAPI"/>
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/>
 </p>
 
 ---
 
-## 💼 Experiencia
+## Experiencia
 
-| Período | Rol | Empresa |
-|---------|-----|---------|
-| 2025 - Presente | Fundador & Desarrollador | **QuanThia** |
-| 2023 - Presente | Full-Stack Developer | **Freelance** |
-| Mar 2023 - Dic 2023 | Ingeniero de Software C++ | **VRIP UBB** |
-| Ene 2022 - Feb 2023 | Administrador de Sistemas | **M2Technic** |
+| Período | Rol | Empresa / Organización |
+|---|---|---|
+| Oct 2024 - Presente | Full-Stack Developer & Fundador | **QuanThia / Proyectos de Desarrollo** |
+| Jul 2026 - Presente | Backend Developer & Project Manager | **No Country** |
+| Mar 2023 - Dic 2023 | Ingeniero de Software C++ | **VRIP UBB (Lab. Automatización)** |
+| Ene 2022 - Feb 2023 | Administrador de Sistemas y BD | **M2Technic** |
 
 ---
 
-## 📂 Proyectos Destacados
+## Proyectos Destacados
 
 <table>
   <tr>
     <td width="50%">
-      <h3>🏗️ QuanThia</h3>
-      <p>Plataforma corporativa con e-commerce, CRM e integración IA para PyMEs en Chile.</p>
-      <a href="https://quanthia.cl" target="_blank">quanthia.cl →</a>
+      <h3>💸 MandaFácil</h3>
+      <p>App web instalable (PWA) y Android (TWA) de remesas 24/7 desde Chile con calculadora en tiempo real, seguimiento por código y panel admin en Supabase.</p>
+      <a href="https://mandafacil.cl" target="_blank">mandafacil.cl →</a>
     </td>
     <td width="50%">
-      <h3>📱 PAES Studio</h3>
-      <p>Aplicación web para practicar exámenes PAES con generación IA.</p>
-      <a href="https://paes-studio.quanthia.cl" target="_blank">paes-studio.quanthia.cl →</a>
+      <h3>🏗️ QuanThia</h3>
+      <p>Plataforma corporativa de ingeniería de software con backend a medida, sistema de cotizaciones e integración con IA para PyMEs en Chile.</p>
+      <a href="https://quanthia.cl" target="_blank">quanthia.cl →</a>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3>⚡ VYRON</h3>
-      <p>Sitio web de marca premium con catálogo de productos.</p>
-      <a href="https://vyron.cl" target="_blank">vyron.cl →</a>
+      <h3>📚 PAES Studio</h3>
+      <p>Plataforma web de preparación para la PAES con 40 exámenes reales, 2.401 preguntas, atajos de teclado y navegación interactiva.</p>
+      <a href="https://paes-studio.quanthia.cl" target="_blank">paes-studio.quanthia.cl →</a>
     </td>
     <td width="50%">
-      <h3>💼 Portfolio</h3>
-      <p>Este sitio — Next.js 16, Framer Motion, Velite MDX.</p>
-      <a href="https://sebastian-canales.quanthia.cl" target="_blank">sebastian-canales.quanthia.cl →</a>
+      <h3>⚡ VYRON</h3>
+      <p>E-commerce y catálogo digital orientado a conversión con navegación fluida y diseño responsivo.</p>
+      <a href="https://vyron.cl" target="_blank">vyron.cl →</a>
     </td>
   </tr>
 </table>
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats-xi-virid-71.vercel.app/api?username=zubzerozD&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&timestamp=1" alt="GitHub Stats" />
@@ -94,33 +98,34 @@
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Lenguajes
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="45" height="45"/>
 </p>
 
 ### Frontend & Backend
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="45" height="45"/>
 </p>
 
-### Bases de Datos
+### Bases de Datos & Cloud
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt="Firebase" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" alt="Supabase" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="45" height="45"/>
 </p>
 
 ### Herramientas
@@ -128,18 +133,17 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" alt="Photoshop" width="45" height="45"/>
 </p>
 
 ---
 
-## 📫 Contacto
+## Contacto
 
 <p align="center">
   <a href="https://sebastian-canales.quanthia.cl" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
   </a>
-  <a href="https://www.linkedin.com/in/sebasti%C3%A1n-canales/" target="_blank">
+  <a href="https://www.linkedin.com/in/sebastian-canales-ortiz/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/zubzerozD" target="_blank">
