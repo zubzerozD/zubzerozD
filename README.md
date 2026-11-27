@@ -47,7 +47,6 @@
 | Período | Rol | Empresa / Organización |
 |---|---|---|
 | Oct 2024 - Presente | Full-Stack Developer & Fundador | **QuanThia / Proyectos de Desarrollo** |
-| Jul 2026 - Presente | Backend Developer & Project Manager | **No Country** |
 | Mar 2023 - Dic 2023 | Ingeniero de Software C++ | **VRIP UBB (Lab. Automatización)** |
 | Ene 2022 - Feb 2023 | Administrador de Sistemas y BD | **M2Technic** |
 
