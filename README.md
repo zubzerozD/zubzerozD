@@ -1,7 +1,7 @@
 <div id="header" align="center">
   <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzM5Y2JmYTYzZjY1ZTg5ZTM5YmU3MWE5NjVjM2I4OTVmMTVhOWFlYyZjdD1n/XPgWHIXKs6iikOx5a1/giphy.gif" width="180" alt="Coding GIF" style="border-radius: 50%;" />
   <h1>Hola, soy Sebastián Canales 👋</h1>
-  <h3>Ingeniero Civil en Informática · Full-Stack Developer</h3>
+  <h3>Ingeniero Civil en Informática · Full-Stack Developer · Casi 5 años desarrollando software</h3>
   <p><i>"Construyendo software que resuelve problemas reales."</i></p>
 </div>
 
@@ -46,7 +46,9 @@
 
 | Período | Rol | Empresa / Organización |
 |---|---|---|
-| Oct 2024 - Presente | Full-Stack Developer & Fundador | **QuanThia / Proyectos de Desarrollo** |
+| Oct 2024 - Presente | Full-Stack Developer Freelance | **Proyectos independientes** |
+| Oct 2026 | Desarrollador Backend (simulación laboral) | **No Country** |
+| Jul 2026 | Project Manager & Frontend Developer (hackathon) | **No Country** |
 | Mar 2023 - Dic 2023 | Ingeniero de Software C++ | **VRIP UBB (Lab. Automatización)** |
 | Ene 2022 - Feb 2023 | Administrador de Sistemas y BD | **M2Technic** |
 
@@ -62,9 +64,9 @@
       <a href="https://mandafacil.cl" target="_blank">mandafacil.cl →</a>
     </td>
     <td width="50%">
-      <h3>🏗️ QuanThia</h3>
-      <p>Plataforma corporativa de ingeniería de software con backend a medida, sistema de cotizaciones e integración con IA para PyMEs en Chile.</p>
-      <a href="https://quanthia.cl" target="_blank">quanthia.cl →</a>
+      <h3>📨 Webmail multi-cliente</h3>
+      <p>Webmail SaaS multi-cliente sobre Resend: cada cliente entra por su propio dominio, con llaves cifradas en Supabase Vault, aislamiento con RLS y bandeja en tiempo real.</p>
+      <a href="https://github.com/zubzerozD/quanthia-mail" target="_blank">Ver código →</a>
     </td>
   </tr>
   <tr>
@@ -77,6 +79,29 @@
       <h3>⚡ VYRON</h3>
       <p>E-commerce y catálogo digital orientado a conversión con navegación fluida y diseño responsivo.</p>
       <a href="https://vyron.cl" target="_blank">vyron.cl →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🤖 CRM de prospección con IA</h3>
+      <p>Pipeline de ventas donde la IA analiza cada negocio y redacta correos y WhatsApp con revisión humana antes de enviar, más un servidor MCP para agentes.</p>
+    </td>
+    <td width="50%">
+      <h3>💳 flow-cl-node</h3>
+      <p>Librería open source en npm para la API de pagos de Flow.cl: TypeScript sin dependencias, firma HMAC-SHA256, errores tipados y CI en GitHub Actions.</p>
+      <a href="https://www.npmjs.com/package/flow-cl-node" target="_blank">npm →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>🐸 SapoB2B</h3>
+      <p>SaaS multi-tenant de prospección B2B: análisis de sitios y reseñas con IA (Gemini), aislamiento por organización con RLS y cobros con Flow.cl.</p>
+      <a href="https://sapob2b.cl" target="_blank">sapob2b.cl →</a>
+    </td>
+    <td width="50%">
+      <h3>♟️ IA-Zero</h3>
+      <p>Motor de ajedrez estilo AlphaZero con MCTS y redes neuronales (PyTorch), con API en FastAPI.</p>
+      <a href="https://github.com/zubzerozD/IA-Zero" target="_blank">Ver código →</a>
     </td>
   </tr>
 </table>
@@ -105,7 +130,8 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" alt="C#" width="45" height="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="45" height="45"/>
 </p>
 
 ### Frontend & Backend
