@@ -66,7 +66,6 @@
     <td width="50%">
       <h3>📨 Webmail multi-cliente</h3>
       <p>Webmail SaaS multi-cliente sobre Resend: cada cliente entra por su propio dominio, con llaves cifradas en Supabase Vault, aislamiento con RLS y bandeja en tiempo real.</p>
-      <a href="https://github.com/zubzerozD/quanthia-mail" target="_blank">Ver código →</a>
     </td>
   </tr>
   <tr>
